@@ -37,13 +37,13 @@ This organization serves as a workspace for:
 An open document-sharing Android application.
 - Built using Kotlin and Jetpack Compose
 - Supports document upload, search, and previews
-- Published on Google Play Store
+- Published on Google Play Store: https://play.google.com/store/apps/details?id=com.dharamstudios.peerdocs
 
 ### **Auto DND**
 An offline-first Android application.
 - Automatically manages Do Not Disturb mode based on user-defined rules
 - Focused on system-level Android features and reliability
-- Published on Google Play Store
+- Published on Google Play Store: https://play.google.com/store/apps/details?id=com.dharamstudios.peace
 
 ---
 
